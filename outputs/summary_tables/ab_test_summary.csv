@@ -1,0 +1,3 @@
+experiment_group,sample_size,conversions,conversion_rate
+control,897,438,0.4882943143812709
+treatment,903,477,0.5282392026578073
